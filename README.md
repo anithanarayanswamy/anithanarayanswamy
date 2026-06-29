@@ -65,7 +65,7 @@ EventBridge (7AM IST) → Step Functions → Lambda (fetch → transform → enr
 | Certification | Status |
 |---|---|
 | AWS Certified Solutions Architect – Associate (SAA-C03) | ✅ Certified Feb 2026 |
-| Certified Kubernetes Application Developer (CKAD) | 🔄 In Progress — Jun 2026 |
+| Certified Kubernetes Application Developer (CKAD) | 🔄 In Progress — July 2026 |
 
 ---
 
