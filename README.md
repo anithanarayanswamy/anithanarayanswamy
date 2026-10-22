@@ -3,7 +3,7 @@
 **DevOps & Release Automation Engineer** — I build the systems that ship software reliably.
 
 3 years building CI/CD pipelines, release automation, and cloud infrastructure at enterprise scale.  
-Currently deepening cloud-native skills: **AWS SAA-C03 certified · CKAD in progress (Jun 2026)**
+Currently deepening cloud-native skills: **AWS SAA-C03 certified · CKAD in progress**
 
 ---
 
@@ -65,7 +65,7 @@ EventBridge (7AM IST) → Step Functions → Lambda (fetch → transform → enr
 | Certification | Status |
 |---|---|
 | AWS Certified Solutions Architect – Associate (SAA-C03) | ✅ Certified Feb 2026 |
-| Certified Kubernetes Application Developer (CKAD) | 🔄 In Progress — July 2026 |
+| Certified Kubernetes Application Developer (CKAD) | 🔄 In Progress |
 
 ---
 
@@ -80,7 +80,7 @@ Contributed the `/lsp` command end-to-end: command logic, TSX UI component, comm
 
 ## 📈 Currently Working On
 
-- ⚙️ Completing CKAD certification (June 2026)
+- ⚙️ Completing CKAD certification (Nov 2026)
 - 🏗️ Extending the AWS pipeline with Kubernetes CronJob + Helm chart
 - 📊 Adding Prometheus + Grafana observability layer
 
